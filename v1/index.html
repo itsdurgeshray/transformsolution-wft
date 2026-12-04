@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRANSFORM Solutions | Data Annotation, Human in the Loop, Research and Operations Support</title>
+<meta name="description" content="Dedicated teams for data annotation, AI validation, research support and back-office operations. Since 2002, 700+ clients, 95% retention.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="site.css">
+<script>if(/[?&]figma/.test(location.search))document.documentElement.classList.add('figma');document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="8" width="10" height="8" rx="1"/></symbol>
+    <symbol id="i-usercheck" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><polyline points="16 11 18 13 22 9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/><path d="M22 10v6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16"/><path d="M4 16h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav__pill">
+    <a class="nav__logo" href="https://www.transformsolution.com/" aria-label="TRANSFORM Solutions home">
+      <img class="lg-w" src="../assets/img/logo-white.png" alt="TRANSFORM Solutions">
+      <img class="lg-c" src="../assets/img/logo.png" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#stories">Success Stories</a>
+      <a href="https://www.transformsolution.com/current-openings">Careers <span class="hiring">Hiring</span></a>
+      <a href="#story">Company</a>
+    </nav>
+    <a class="btn btn--sm btn--red" href="https://www.transformsolution.com/book-a-consultation"><span>Let's talk</span><svg class="i"><use href="#i-arrow"/></svg></a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+  <div class="nav__sheet" aria-hidden="true">
+    <a href="#services">Services</a>
+    <a href="#industries">Industries</a>
+    <a href="#stories">Success Stories</a>
+    <a href="https://www.transformsolution.com/current-openings">Careers</a>
+    <a href="#story">Company</a>
+    <a class="btn btn--red" href="https://www.transformsolution.com/book-a-consultation"><span>Let's see if we're the right fit</span><svg class="i"><use href="#i-arrow"/></svg></a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero dark" id="top" data-nav="dark">
+  <canvas class="gl" data-variant="0" aria-hidden="true"></canvas>
+  <div class="hero__in wrap">
+    <p class="hero__lead" data-h>Your operations probably look fine from the outside.</p>
+    <h1 class="hero__h1" data-h>The people running them know better.</h1>
+    <p class="hero__sub" data-h>We fix that, with data annotation, AI validation, research support and operations teams that actually work.</p>
+
+    <form class="console" data-h action="https://www.transformsolution.com/book-a-consultation" method="get" onsubmit="return false">
+      <label class="console__label" for="brief">Tell us what's slowing you down</label>
+      <div class="console__field">
+        <textarea id="brief" rows="2" aria-label="Tell us what's slowing you down"></textarea>
+        <span class="console__ph" aria-hidden="true"><span class="ph-t"></span><i class="caret"></i></span>
+      </div>
+      <div class="console__row">
+        <div class="chips" role="tablist" aria-label="Area">
+          <button type="button" class="chip is-on" data-k="0"><svg class="i"><use href="#i-scan"/></svg>Annotation</button>
+          <button type="button" class="chip" data-k="1"><svg class="i"><use href="#i-usercheck"/></svg>Human in the loop</button>
+          <button type="button" class="chip" data-k="2"><svg class="i"><use href="#i-search"/></svg>Research</button>
+          <button type="button" class="chip" data-k="3"><svg class="i"><use href="#i-flow"/></svg>Operations</button>
+        </div>
+        <a class="btn btn--red console__go" href="https://www.transformsolution.com/book-a-consultation"><span>Talk to us</span><svg class="i"><use href="#i-arrow"/></svg></a>
+      </div>
+    </form>
+    <a class="hero__pilot" data-h href="https://www.transformsolution.com/contact-us">Or run a pilot, no commitment <svg class="i"><use href="#i-right"/></svg></a>
+  </div>
+
+  <div class="hero__logos" data-h>
+    <p>Since 2002 &middot; 700 clients &middot; 95 out of 100 still with us</p>
+    <div class="marq"><div class="marq__track">
+      <img src="../assets/clients/2.png" alt=""><img src="../assets/clients/3.png" alt=""><img src="../assets/clients/4.png" alt=""><img src="../assets/clients/5.png" alt=""><img src="../assets/clients/6.png" alt=""><img src="../assets/clients/7.png" alt=""><img src="../assets/clients/8.png" alt=""><img src="../assets/clients/9.png" alt=""><img src="../assets/clients/10.png" alt=""><img src="../assets/clients/11.png" alt=""><img src="../assets/clients/12.png" alt=""><img src="../assets/clients/eatnow.png" alt="EatNow">
+    </div></div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof" data-nav="light">
+  <div class="wrap">
+    <div class="proof__head">
+      <h2 class="h2" data-r>Twenty-three years of the same clients coming back. <span class="mute">That's the short version of everything below.</span></h2>
+    </div>
+    <div class="stats">
+      <div class="stat" data-r><b data-count="700" data-suf="+">700+</b><span>Clients served</span></div>
+      <div class="stat" data-r><b data-count="95" data-suf="%">95%</b><span>Retention rate</span></div>
+      <div class="stat" data-r><b data-count="23" data-suf="+">23+</b><span>Years in operation</span></div>
+      <div class="stat" data-r><b data-count="2800" data-suf="+">2,800+</b><span>Processes automated</span></div>
+    </div>
+    <div class="why">
+      <div class="why__copy" data-r>
+        <h3>Why teams stay for 23 years</h3>
+        <p>Most clients didn't start with a long brief. They started with a problem. We told them honestly whether we could help. That's still how it works.</p>
+      </div>
+      <ul class="why__list">
+        <li data-r><span class="ic"><svg class="i"><use href="#i-users"/></svg></span><div><b>Dedicated teams</b><span>Not freelancers, not a shared pool.</span></div></li>
+        <li data-r><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><div><b>ISO 27001 security</b><span>Your data handled to audited standards.</span></div></li>
+        <li data-r><span class="ic"><svg class="i"><use href="#i-plug"/></svg></span><div><b>Your tools, day one</b><span>We work inside your existing stack.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svc" id="services" data-nav="light">
+  <div class="wrap svc__head">
+    <h2 class="h2" data-r>What we do, <span class="mute">and who it's actually for.</span></h2>
+    <p class="lede" data-r>Four areas we've been doing long enough to be genuinely useful at.</p>
+  </div>
+  <div class="svc__pin">
+    <div class="wrap svc__grid">
+      <ol class="svc__list">
+        <li class="svc__item is-on" data-i="0">
+          <button type="button" class="svc__btn"><span class="n">01</span><span class="t">Data Annotation</span><span class="for">For AI and machine learning teams</span></button>
+          <div class="svc__body"><div>
+            <p class="svc__line">Training data that actually holds up in production.</p>
+            <p>Structured labeling, classification and annotation for model training, inside your labeling tools and pipelines. Human review is built into the workflow, not added as an afterthought.</p>
+            <img class="svc__mimg" src="../assets/img/v1/svc-annotation.jpg" alt="Analyst reviewing bounding-box annotations on a street scene">
+          </div></div>
+        </li>
+        <li class="svc__item" data-i="1">
+          <button type="button" class="svc__btn"><span class="n">02</span><span class="t">Human in the Loop</span><span class="for">For AI teams deploying in production</span></button>
+          <div class="svc__body"><div>
+            <p class="svc__line">Human reviewers where your AI needs them most.</p>
+            <p>The validation layer between your model output and your end user. We catch what automated systems miss, flag edge cases and keep the audit trail that makes AI deployments defensible.</p>
+            <img class="svc__mimg" src="../assets/img/v1/svc-hitl.jpg" alt="Reviewer validating model output">
+          </div></div>
+        </li>
+        <li class="svc__item" data-i="2">
+          <button type="button" class="svc__btn"><span class="n">03</span><span class="t">Research Support</span><span class="for">For VC/PE firms and consulting practices</span></button>
+          <div class="svc__body"><div>
+            <p class="svc__line">Research your team can act on, not file away.</p>
+            <p>Desk research, competitive analysis, market mapping and deal sourcing support, inside your templates and turnaround requirements from day one.</p>
+            <img class="svc__mimg" src="../assets/img/v1/svc-research.jpg" alt="Analyst desk with market maps and spreadsheet">
+          </div></div>
+        </li>
+        <li class="svc__item" data-i="3">
+          <button type="button" class="svc__btn"><span class="n">04</span><span class="t">Operations Support</span><span class="for">For eCommerce operators and growing businesses</span></button>
+          <div class="svc__body"><div>
+            <p class="svc__line">Back-office operations that run without being watched.</p>
+            <p>Order management, catalog operations, customer support workflows and the administrative processes that need to run reliably every day.</p>
+            <img class="svc__mimg" src="../assets/img/v1/svc-ops.jpg" alt="eCommerce catalog operations workstation">
+          </div></div>
+        </li>
+      </ol>
+
+      <div class="stage" aria-hidden="true">
+        <div class="stage__frame">
+          <figure class="sc is-on" data-i="0">
+            <img src="../assets/img/v1/svc-annotation.jpg" alt="">
+            <div class="glass g-br"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span><div><b>Human review passed</b><span>Batch 14 &middot; ready for training</span></div></div>
+          </figure>
+          <figure class="sc" data-i="1">
+            <img src="../assets/img/v1/svc-hitl.jpg" alt="">
+            <div class="glass g-list">
+              <b class="gh">Model output</b>
+              <div class="row"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span>Approved<em>auto</em></div>
+              <div class="row"><span class="dot fl"><svg class="i"><use href="#i-flag"/></svg></span>Edge case flagged<em>reviewer</em></div>
+              <div class="row"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span>Corrected and logged<em>audit</em></div>
+            </div>
+          </figure>
+          <figure class="sc" data-i="2">
+            <img src="../assets/img/v1/svc-research.jpg" alt="">
+            <div class="glass g-list">
+              <b class="gh">Market map</b>
+              <div class="bars"><i style="--w:92%"></i><i style="--w:74%"></i><i style="--w:61%"></i><i style="--w:48%"></i><i style="--w:33%"></i></div>
+              <span class="gs">Delivered in your template</span>
+            </div>
+          </figure>
+          <figure class="sc" data-i="3">
+            <img src="../assets/img/v1/svc-ops.jpg" alt="">
+            <div class="glass g-list">
+              <b class="gh">Today</b>
+              <div class="row"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span>Orders processed<em>on time</em></div>
+              <div class="row"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span>Catalog updated<em>live</em></div>
+              <div class="row"><span class="dot ok"><svg class="i"><use href="#i-check"/></svg></span>Tickets resolved<em>closed</em></div>
+            </div>
+          </figure>
+        </div>
+        <div class="stage__prog"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases" id="stories" data-nav="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-r>What it looks like in practice.</h2>
+      <p class="lede" data-r>Two situations. Both real. Details adjusted for confidentiality.</p>
+    </div>
+    <div class="cases__grid">
+      <article class="case" data-r>
+        <div class="case__media"><img src="../assets/img/v1/case-ai.jpg" alt="Annotated image tiles on a monitor"><span class="pill">Data Annotation / HITL</span></div>
+        <div class="case__body">
+          <h3>AI startup, image annotation and human validation</h3>
+          <dl>
+            <div><dt>Problem</dt><dd>Accuracy looked fine in testing, then dropped in production. Labels were inconsistent, with no human review to catch it.</dd></div>
+            <div><dt>What we did</dt><dd>Rebuilt the labeling workflow and added validation checkpoints.</dd></div>
+          </dl>
+          <div class="case__result">
+            <div><b>3 weeks</b><span>to a clean training pipeline. Annotation accuracy stabilized.</span></div>
+            <svg class="spark" viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true"><path class="base" d="M0 60H220"/><path class="ln" d="M0 22 C30 22 40 24 55 40 S80 70 95 64 S120 30 140 24 S190 20 220 20"/><circle cx="220" cy="20" r="3.5"/></svg>
+          </div>
+        </div>
+      </article>
+      <article class="case" data-r>
+        <div class="case__media"><img src="../assets/img/v1/case-pe.jpg" alt="Analysts reviewing a research deck"><span class="pill">Research Support</span></div>
+        <div class="case__body">
+          <h3>Private equity firm, deal research operations</h3>
+          <dl>
+            <div><dt>Problem</dt><dd>Analysts spent nearly half their time gathering data: CRM updates, competitor profiles, sector mapping.</dd></div>
+            <div><dt>What we did</dt><dd>Built a dedicated research team inside their existing templates. Two weeks to transition.</dd></div>
+          </dl>
+          <div class="case__result">
+            <div><b>40%</b><span>of analyst time recovered. Running for two years.</span></div>
+            <div class="split" aria-hidden="true"><i class="a"></i><i class="b"></i></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="center"><a class="btn btn--ink" href="https://www.transformsolution.com/book-a-consultation" data-r><span>Start a conversation</span><svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients dark" data-nav="dark">
+  <div class="clients__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2 center" data-r>Companies we work with.</h2>
+  </div>
+  <div class="tiles">
+    <div class="tiles__track">
+      <span class="tile"><img src="../assets/clients/13.png" alt=""></span><span class="tile"><img src="../assets/clients/14.png" alt=""></span><span class="tile"><img src="../assets/clients/15.png" alt=""></span><span class="tile"><img src="../assets/clients/16.png" alt=""></span><span class="tile"><img src="../assets/clients/17.png" alt=""></span><span class="tile"><img src="../assets/clients/18.png" alt=""></span><span class="tile"><img src="../assets/clients/19.png" alt=""></span><span class="tile"><img src="../assets/clients/21.png" alt=""></span><span class="tile"><img src="../assets/clients/22.png" alt=""></span><span class="tile"><img src="../assets/clients/23.png" alt=""></span><span class="tile"><img src="../assets/clients/25.png" alt=""></span>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story" data-nav="light">
+  <div class="wrap story__grid">
+    <figure class="story__img" data-r><img src="../assets/img/v1/surat.jpg" alt="The TRANSFORM Solutions office in Surat, India"><figcaption><svg class="i"><use href="#i-pin"/></svg>Surat, India</figcaption></figure>
+    <div class="story__copy">
+      <h2 class="h2" data-r>Built slowly, <span class="mute">in a city no one expected it from.</span></h2>
+      <p class="lede" data-r>No external capital. No aggressive sales motion. Just steady delivery, one client at a time.</p>
+      <ol class="tl">
+        <li data-r><b>2002</b><span>Started in Surat, India.</span></li>
+        <li data-r><b>2020</b><span>COVID hit and our region flooded. Not one client engagement was disrupted. That continuity was built in from the start.</span></li>
+        <li data-r><b>Today</b><span>700+ clients, ISO 27001 and ISO 9001 certified.</span></li>
+      </ol>
+      <a class="btn btn--line" href="https://www.transformsolution.com/about-us" data-r><span>See how we work</span><svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="ind" id="industries" data-nav="light">
+  <div class="wrap">
+    <div class="sec-head left">
+      <h2 class="h2" data-r>Industries where we've done enough work <span class="mute">to know the problems.</span></h2>
+      <p class="lede" data-r>They didn't come from a strategy session. They came from clients with real problems who needed the operational side figured out without a long ramp-up.</p>
+    </div>
+    <div class="bento">
+      <article class="cell" data-r><svg class="i"><use href="#i-brief"/></svg><h3>Administration</h3><p>Approvals, updates and follow-ups kept organized, with less friction in daily handoffs.</p></article>
+      <article class="cell" data-r><svg class="i"><use href="#i-bank"/></svg><h3>FinTech &amp; FinServ</h3><p>Constant data checks and regulated work, documented clearly so core finance stays on track.</p></article>
+      <article class="cell" data-r><svg class="i"><use href="#i-db"/></svg><h3>Data &amp; Information Services</h3><p>Data preparation and refined datasets, accurate enough to build decisions on.</p></article>
+      <article class="cell" data-r><svg class="i"><use href="#i-play"/></svg><h3>Digital Media &amp; Entertainment</h3><p>Outreach, partner coordination and campaign reporting, so creative teams stay on production.</p></article>
+      <article class="cell" data-r><svg class="i"><use href="#i-bag"/></svg><h3>eCommerce &amp; Retail</h3><p>Clean product data, accurate orders and prompt responses at catalog scale.</p></article>
+      <article class="cell" data-r><svg class="i"><use href="#i-cap"/></svg><h3>Education &amp; EdTech</h3><p>Records, course updates and student requests, handled steadily every cycle.</p></article>
+      <article class="cell cell--feat" data-r>
+        <img src="../assets/img/v1/team.jpg" alt="A TRANSFORM team reviewing work together">
+        <div class="feat__in">
+          <p>We ended up useful in these areas because we stayed close enough to each client to understand what was actually breaking.</p>
+          <a class="btn btn--white btn--sm" href="https://www.transformsolution.com/industries"><span>We also work in</span><svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="voices dark" data-nav="dark">
+  <div class="wrap voices__head">
+    <h2 class="h2" data-r>Some of what clients have said.</h2>
+    <div class="arrows" data-r>
+      <button type="button" class="arr" data-d="-1" aria-label="Previous"><svg class="i"><use href="#i-left"/></svg></button>
+      <button type="button" class="arr" data-d="1" aria-label="Next"><svg class="i"><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+  <div class="slider" data-r>
+    <div class="slider__track">
+      <figure class="quote">
+        <div class="quote__mark"><span>FG</span>FirstGiving</div>
+        <blockquote>We have worked with TRANSFORM Solutions on various projects, and their team is consistently responsive, diligent, and reliable across every engagement.</blockquote>
+        <figcaption><b>Kurt Steiner</b><span>Vice President of Sales, FirstGiving</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="quote__mark"><span>Ta</span>Tarifica</div>
+        <blockquote>Their responsiveness, capability, and willingness to help have made them a truly valued partner. They always deliver quality research on time and at a fair cost.</blockquote>
+        <figcaption><b>Richard Dorfman</b><span>Chief Executive Officer, Tarifica</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="quote__mark"><span>EN</span>EatNow</div>
+        <blockquote>From our startup phase to our current growth stage, TRANSFORM Solutions has scaled effortlessly with us while delivering dependable and valuable customer support.</blockquote>
+        <figcaption><b>Matthew Dyer</b><span>Founder, EatNow</span></figcaption>
+      </figure>
+      <figure class="quote">
+        <div class="quote__mark"><span>Cv</span>Covve</div>
+        <blockquote>Their professionalism, responsiveness, and exceptional speed, quality, and scalability make them a standout partner. Truly impressive work.</blockquote>
+        <figcaption><b>Alex Protogerellis</b><span>Chief Technology Officer, Covve</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="wrap voices__foot">
+    <div class="dots"><i class="is-on"></i><i></i><i></i><i></i></div>
+    <a class="link" href="https://www.transformsolution.com/testimonials">Explore all reviews <svg class="i"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="proc" data-nav="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" data-r>How most engagements start.</h2>
+      <p class="lede" data-r>Same three steps almost every time. No long procurement, no six-month pilot.</p>
+    </div>
+    <div class="proc__grid">
+      <svg class="proc__rail" viewBox="0 0 2 1000" preserveAspectRatio="none" aria-hidden="true"><line x1="1" y1="0" x2="1" y2="1000"/></svg>
+      <div class="step s1">
+        <div class="step__txt" data-r><span class="dotn">01</span><h3>A 30-minute conversation</h3><p>We ask what's slowing you down. No slide deck. If it matches something we're genuinely good at, we'll say so. If it doesn't fit, we'll say that too.</p></div>
+        <div class="cube" data-cube><svg viewBox="0 0 200 200"><g class="cb"><path d="M100 30 165 62 100 94 35 62Z"/><path d="M35 62v66l65 32V94"/><path d="M165 62v66l-65 32"/><path class="in" d="M100 46 140 66 100 86 60 66Z"/></g><g class="ico" transform="translate(100 66) scale(1 .5) rotate(45)"><path d="M-14 6A15 15 0 1 1-8 13l-9 3Z"/></g></svg></div>
+      </div>
+      <div class="step s2">
+        <div class="step__txt" data-r><span class="dotn">02</span><h3>A small, defined pilot</h3><p>Usually one to two weeks, scoped tightly so both sides can see whether the workflow fits before anyone commits. Most clients say this is where they decide.</p></div>
+        <div class="cube" data-cube><svg viewBox="0 0 200 200"><g class="cb"><path d="M100 30 165 62 100 94 35 62Z"/><path d="M35 62v66l65 32V94"/><path d="M165 62v66l-65 32"/><path class="in" d="M100 46 140 66 100 86 60 66Z"/></g><g class="ico" transform="translate(100 66) scale(1 .5) rotate(45)"><circle r="14"/><circle r="6"/><path d="M0-20v6M0 14v6M-20 0h6M14 0h6"/></g></svg></div>
+      </div>
+      <div class="step s3">
+        <div class="step__txt" data-r><span class="dotn">03</span><h3>A dedicated team, built around the work</h3><p>Built for your requirements, not a shared resource pool. One point of contact, clear ownership. We tell you when something needs attention before you notice it.</p></div>
+        <div class="cube" data-cube><svg viewBox="0 0 200 200"><g class="cb"><path d="M100 30 165 62 100 94 35 62Z"/><path d="M35 62v66l65 32V94"/><path d="M165 62v66l-65 32"/><path class="in" d="M100 46 140 66 100 86 60 66Z"/></g><g class="ico" transform="translate(100 66) scale(1 .5) rotate(45)"><circle cx="-6" cy="-6" r="6"/><circle cx="9" cy="-3" r="4.5"/><path d="M-18 14a12 12 0 0 1 24 0M4 13a9 9 0 0 1 14-6"/></g></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta dark" data-nav="dark">
+  <canvas class="gl" data-variant="1" aria-hidden="true"></canvas>
+  <div class="wrap cta__in">
+    <h2 class="cta__h" data-r>No fully formed brief needed. <span>That's fine.</span></h2>
+    <p class="hero__sub" data-r>Tell us what's slowing you down. If it matches something we're good at, we'll say so. If it doesn't, we'll say that too. 30 minutes, no obligation.</p>
+    <div class="cta__btns" data-r>
+      <a class="btn btn--red" href="https://www.transformsolution.com/book-a-consultation"><span>Let's see if we're the right fit</span><svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="https://www.transformsolution.com/contact-us"><span>Run a pilot, no commitment</span></a>
+    </div>
+    <p class="cta__note" data-r>Most clients start with a small pilot. If it works, we expand from there.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot dark" data-nav="dark">
+  <div class="wrap">
+    <div class="foot__top">
+      <div class="foot__brand">
+        <img src="../assets/img/logo-white.png" alt="TRANSFORM Solutions" class="foot__logo">
+        <ul class="contact">
+          <li><svg class="i"><use href="#i-pin"/></svg>1005 Congress Avenue, Suite 925, Austin, TX 78701</li>
+          <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+15129558808">(512) 955-8808</a></li>
+          <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:sales@transformsolution.com">sales@transformsolution.com</a></li>
+        </ul>
+      </div>
+      <div class="foot__cols">
+        <div><h4>Services</h4><a href="https://www.transformsolution.com/data-annotation">Data Annotation</a><a href="https://www.transformsolution.com/human-in-the-loop">Human in the Loop</a><a href="https://www.transformsolution.com/research-support">Research Support</a><a href="https://www.transformsolution.com/operations-support">Operations Support</a></div>
+        <div><h4>Success Stories</h4><a href="https://www.transformsolution.com/case-studies">Case Studies</a><a href="https://www.transformsolution.com/testimonials">Testimonials</a><a href="https://www.transformsolution.com/clients">Clients</a></div>
+        <div><h4>Company</h4><a href="https://www.transformsolution.com/about-us">About Us</a><a href="https://www.transformsolution.com/why-transform">Why TRANSFORM?</a><a href="https://www.transformsolution.com/partner-with-us">Partner with us</a><a href="https://www.transformsolution.com/contact-us">Contact us</a><a href="https://www.transformsolution.com/faqs">FAQs</a><a href="https://www.transformsolution.com/blog">Blogs</a></div>
+      </div>
+    </div>
+    <div class="news">
+      <div><h4>Newsletter</h4><p>The latest news and updates from TRANSFORM Solutions, in your inbox.</p></div>
+      <form class="news__f" onsubmit="return false"><input type="email" placeholder="Your work email" aria-label="Email"><button class="btn btn--white btn--sm" type="submit"><span>Subscribe</span></button></form>
+    </div>
+    <div class="foot__bot">
+      <span>&copy; 2002 to 2025 TRANSFORM Solutions. All rights reserved.</span>
+      <div class="cert"><span>ISO 27001</span><span>ISO 9001</span></div>
+      <div class="legal"><a href="https://www.transformsolution.com/privacy-policy">Privacy Policy</a><a href="https://www.transformsolution.com/terms-of-service">Terms of Service</a><a class="soc" href="https://www.linkedin.com/company/transform-solutions" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="../assets/gl.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
