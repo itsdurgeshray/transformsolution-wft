@@ -7,7 +7,7 @@
   'uniform vec2 R;uniform float T;uniform vec2 M;uniform float V;uniform float D;',
   'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}',
   'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}',
-  'float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}',
+  'float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}',
   'void main(){',
   ' vec2 uv=gl_FragCoord.xy/R; float asp=R.x/R.y; vec2 p=vec2(uv.x*asp,uv.y);',
   ' float t=T*.035;',
@@ -21,7 +21,7 @@
   ' col+=mint*pow(glow,3.)*.22*f;',
   ' vec2 mp=vec2(M.x*asp,M.y); float d=length(p-mp); col+=vec3(.25,.55,.45)*.16*exp(-d*d*5.);',
   /* halftone: corners + bottom band */
-  ' float cell=7.*D; vec2 g=gl_FragCoord.xy/cell; vec2 gc=floor(g)*cell/R; vec2 cf=fract(g)-.5;',
+  ' float cell=7.*D/.55; vec2 g=gl_FragCoord.xy/cell; vec2 gc=floor(g)*cell/R; vec2 cf=fract(g)-.5;',
   ' float cx=abs(gc.x-.5)*2.;',
   ' float mask=V<.5? smoothstep(.55,1.,cx)*smoothstep(.35,.95,gc.y) + smoothstep(.75,1.,1.-gc.y)*.5 : smoothstep(.6,1.,cx)*.8;',
   ' float nz=fbm(gc*vec2(asp,1.)*3.+vec2(t*2.,0.));',
@@ -41,14 +41,14 @@
     var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
     var al=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
     var uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uM=gl.getUniformLocation(pr,'M'),uV=gl.getUniformLocation(pr,'V'),uD=gl.getUniformLocation(pr,'D');
-    var dpr=Math.min(devicePixelRatio||1,1.5),vis=false,raf=0,mx=.5,my=.35,tx=.5,ty=.35,t0=performance.now()-Math.random()*4e4;
+    var dpr=(innerWidth<700?.45:.55),vis=false,raf=0,mx=.5,my=.35,tx=.5,ty=.35,last=0,t0=performance.now()-Math.random()*4e4;
     gl.uniform1f(uV,+cv.dataset.variant||0);
     function size(){var r=cv.getBoundingClientRect();cv.width=Math.max(1,r.width*dpr|0);cv.height=Math.max(1,r.height*dpr|0);gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uD,dpr);}
     function draw(){
       mx+=(tx-mx)*.04;my+=(ty-my)*.04;
       gl.uniform1f(uT,(performance.now()-t0)/1000);gl.uniform2f(uM,mx,my);
       gl.drawArrays(gl.TRIANGLES,0,3);
-      if(vis&&!reduce)raf=requestAnimationFrame(draw);
+      if(vis&&!reduce)raf=requestAnimationFrame(function(n){if(n-last<32){raf=requestAnimationFrame(arguments.callee);return;}last=n;draw();});
     }
     size();draw();
     addEventListener('resize',function(){size();if(!vis||reduce)draw();});
