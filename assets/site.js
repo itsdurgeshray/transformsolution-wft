@@ -140,7 +140,7 @@ var auto;function resetAuto(){clearInterval(auto);if(!FIG&&!reduce)auto=setInter
 resetAuto();
 addEventListener('resize',function(){qTo(q,true)});
 
-if(FIG||!window.gsap){typeLine(0);$$('.pr__s').forEach(function(el){el.classList.add('in')});return;}
+if(FIG||!window.gsap){typeLine(0);$$('.pr__s,.stat').forEach(function(el){el.classList.add('in')});return;}
 
 /* ---------- motion ---------- */
 gsap.registerPlugin(ScrollTrigger);
@@ -188,6 +188,9 @@ $$('[data-count]').forEach(function(el){
 
 /* story image parallax */
 gsap.fromTo('.story__img img',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.story__img',start:'top bottom',end:'bottom top',scrub:true}});
+
+/* stat micro-charts */
+ScrollTrigger.batch('.stat',{start:'top 88%',once:true,onEnter:function(b){b.forEach(function(el,k){setTimeout(function(){el.classList.add('in')},150+k*120)})}});
 
 /* process: blocks drop in */
 ScrollTrigger.batch('.pr__s',{start:'top 80%',once:true,onEnter:function(b){b.forEach(function(el,k){setTimeout(function(){el.classList.add('in')},k*220)})}});
